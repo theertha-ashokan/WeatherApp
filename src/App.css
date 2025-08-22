@@ -1,0 +1,30 @@
+body{
+  /* background-image: linear-gradient(to right,rgb(172, 172, 223),rgb(207, 207, 232)); */
+   background-image: url('https://images.unsplash.com/photo-1562155618-e1a8bc2eb04f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+#color{
+  color: rgb(163, 162, 177);
+
+}
+#picture{
+  
+  font-size: 20px; /* size of emoji */
+  text-align: center;
+}
+
+/* #font{
+  font-style: italic;
+  text-shadow: 1px 1px 3px rgb(210, 194, 194);
+
+} */
+
+#font, 
+#font * {
+  color: #ffffff !important;
+}
+
+
